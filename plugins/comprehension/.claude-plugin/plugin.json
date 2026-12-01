@@ -1,7 +1,7 @@
 {
   "name": "comprehension",
-  "description": "Skills for understanding and explaining code changes and topics, including interactive HTML explanations and ELI5 visualizations",
-  "version": "2.0.0",
+  "description": "Skills for understanding and explaining code changes and topics, including interactive HTML explanations and visualizations",
+  "version": "2.1.0",
   "author": {
     "name": "Daniel Volnitsky"
   }
